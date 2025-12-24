@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  overflow-x: hidden;
+}
+:root {
+  --text-color: #02132f;
+  --btn-color: #30a8de;
+  --color-white: #ffff;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1490px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ========== */
+/* Navbar */
+/* ========== */
+
+.header-section {
+  background-color: #021c49;
+  padding: 29px 0;
+}
+
+.logo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.nav-btn > .primary-btn {
+  padding: 18px 38px;
+  background-color: #30a8de;
+  color: #ffffff;
+  border-radius: 100px;
+  margin-left: 40px;
+}
+.nav-btn > .primary-btn:hover {
+  background-color: #ffffff;
+  color: black;
+}
+
+.navbar-collapsed,
+nav,
+.navbar-collapsed > ul,
+.nav-btn {
+  display: flex;
+  align-items: center;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+}
+
+.nav-items {
+  margin-left: 55px;
+}
+
+.nav-links {
+  color: #ffffff;
+}
+
+.nav-links:hover {
+  color: #30a8de;
+  border-bottom: 1px solid #ffffff;
+}
+
+.navbar-collapsed {
+  flex-grow: 1;
+  font-size: 16px;
+}
+
+.navbar-collapsed > ul {
+  margin-left: auto;
+}
+
+/* Banner-Section */
+.banner-section {
+  background: url("./assets/background.png") no-repeat center/cover;
+  min-height: 831px;
+  display: flex;
+  align-items: center;
+  padding: 252px;
+}
+.banner-section .container {
+  width: 100%;
+}
+.banner-content {
+  max-width: 900px;
+}
+
+.banner-line1 {
+  margin-bottom: 6px;
+  font-weight: 400;
+  font-size: 27px;
+  letter-spacing: 0.6em;
+  color: var(--deep-blue);
+}
+.banner-line2 {
+  font-size: 80px;
+  margin-bottom: 8px;
+  color: var(--text-color);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+.banner-line3 {
+  font-weight: 400;
+  font-size: 43px;
+  letter-spacing: 0.3em;
+  font-weight: 600;
+}
+.banner-btn {
+  margin-top: 32px;
+}
+.btn-1 {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  background: var(--btn-color);
+  border: 1px solid var(--sky-blue);
+  padding: 18px 38px;
+  border-radius: 100px;
+  color: var(--color-white);
+}
+.btn-1:hover {
+  background-color: var(--color-white);
+  color: black;
+}
+.btn-2 {
+  background: none;
+  border: 1px solid black;
+  margin-left: 17px;
+  color: black;
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 18px 38px;
+  border-radius: 100px;
+}
+.btn-2:hover {
+  background-color: var(--color-white);
+  color: var(--btn-color);
+}
